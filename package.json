@@ -1,0 +1,27 @@
+{
+  "name": "com.synthos.icon-override-generator",
+  "displayName": "Synthos Icon Override Generator",
+  "version": "1.0.0-preview.1",
+  "type": "avatar",
+  "unity": "2022.3",
+  "description": "Reads an avatar's full expressions menu (base menu plus VRCFury), lets you assign or auto-match replacement icons per item, and generates a VRCFury icon override prefab.",
+  "author": {
+    "name": "Synthos",
+    "url": "https://github.com/GRIMREAPER35487/VRC-Icon-Override-Generator"
+  },
+  "keywords": [
+    "vrchat",
+    "avatar",
+    "avatars",
+    "vrcfury",
+    "menu",
+    "icons",
+    "expressions",
+    "synthos"
+  ],
+  "dependencies": {},
+  "vpmDependencies": {
+    "com.vrchat.avatars": ">=3.5.0",
+    "com.vrcfury.vrcfury": ">=1.1298.0"
+  }
+}
